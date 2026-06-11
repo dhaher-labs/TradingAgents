@@ -404,6 +404,13 @@ from tradingagents.default_config import DEFAULT_CONFIG
 ta = TradingAgentsGraph(debug=True, config=DEFAULT_CONFIG.copy())
 
 # forward propagate
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+<!-- Auto-generated package badges -->
+
+![PyPI version](https://img.shields.io/pypi/v/tradingagents?style=flat-square&logo=pypi&color=green) ![PyPI downloads](https://img.shields.io/pypi/dm/tradingagents?style=flat-square&color=brightgreen) ![PyPI license](https://img.shields.io/pypi/l/tradingagents?style=flat-square) [![Deployed](https://img.shields.io/badge/deployed-0.2.5-blue?style=flat-square)](https://pypi.org/project/tradingagents)
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 _, decision = ta.propagate("NVDA", "2026-01-15")
 print(decision)
 ```
