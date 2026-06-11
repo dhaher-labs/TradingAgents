@@ -1,4 +1,3 @@
-<img src="docs/banner.png" width="100%">
 
 <!-- CAPSULE-RENDER HEADER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b71c1c,50:c62828,100:e53935&height=220&section=header&text=TradingAgents&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=Multi-Agent%20LLM%20Financial%20Trading%20Framework&descSize=16&descColor=ffcdd2&descAlignY=50" />
@@ -35,8 +34,7 @@
   <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ja">日本語</a> |
   <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ko">한국어</a> |
   <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=pt">Português</a> |
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ru">Русский</a> |
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=zh">中文</a>
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ru">Русский</a>
 </div>
 
 ---
