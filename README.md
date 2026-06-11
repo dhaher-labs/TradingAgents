@@ -1,72 +1,45 @@
+<img src="docs/banner.png" width="100%">
+
+<!-- CAPSULE-RENDER HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b71c1c,50:c62828,100:e53935&height=220&section=header&text=TradingAgents&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=Multi-Agent%20LLM%20Financial%20Trading%20Framework&descSize=16&descColor=ffcdd2&descAlignY=50" />
+
 > **:fork_and_knife: This is a FORK of [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)**
 > The original project is maintained by the [TauricResearch](https://github.com/TauricResearch) team.
 > This fork may contain additional enhancements, visualizations, and modifications.
 
 [![Fork of TauricResearch/TradingAgents](https://img.shields.io/badge/FORK-TauricResearch%2FTradingAgents-blue?style=for-the-badge&logo=github)](https://github.com/TauricResearch/TradingAgents)
 
-<p align="center">
-  <img src="assets/TauricResearch.png" style="width: 60%; height: auto;">
-</p>
+<!-- TYPING SVG -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Multi-Agent+Trading+Framework;Bull+vs+Bear+Debate;12%2B+LLM+Providers+Supported;Structured+Risk+Debate+Before+Execution" alt="Typing SVG" />
+  </a>
+</div>
 
-<div align="center" style="line-height: 1;">
-  <a href="https://arxiv.org/abs/2412.20138" target="_blank"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv"/></a>
-  <a href="https://discord.com/invite/hk9PGKShPK" target="_blank"><img alt="Discord" src="https://img.shields.io/badge/Discord-TradingResearch-7289da?logo=discord&logoColor=white&color=7289da"/></a>
-  <a href="./assets/wechat.png" target="_blank"><img alt="WeChat" src="https://img.shields.io/badge/WeChat-TauricResearch-brightgreen?logo=wechat&logoColor=white"/></a>
-  <a href="https://x.com/TauricResearch" target="_blank"><img alt="X Follow" src="https://img.shields.io/badge/X-TauricResearch-white?logo=x&logoColor=white"/></a>
-  <br>
-  <a href="https://github.com/TauricResearch/" target="_blank"><img alt="Community" src="https://img.shields.io/badge/Join_GitHub_Community-TauricResearch-14C290?logo=discourse"/></a>
+<br/>
+
+<!-- BADGES -->
+<div align="center">
+
+[![arXiv](https://img.shields.io/badge/arXiv-2412.20138-B31B1B?style=for-the-badge&logo=arxiv)](https://arxiv.org/abs/2412.20138)
+[![Discord](https://img.shields.io/badge/Discord-TradingResearch-7289da?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/hk9PGKShPK)
+[![PyPI](https://img.shields.io/pypi/v/tradingagents?style=for-the-badge&logo=pypi&color=green)](https://pypi.org/project/tradingagents)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
 </div>
 
 <div align="center">
-  <!-- Keep these links. Translations will automatically update with the README. -->
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=de">Deutsch</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=es">Español</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=fr">français</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ja">日本語</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ko">한국어</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=pt">Português</a> | 
-  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ru">Русский</a> | 
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=de">Deutsch</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=es">Español</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=fr">français</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ja">日本語</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ko">한국어</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=pt">Português</a> |
+  <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=ru">Русский</a> |
   <a href="https://www.readme-i18n.com/TauricResearch/TradingAgents?lang=zh">中文</a>
 </div>
 
 ---
-
-# TradingAgents: Multi-Agents LLM Financial Trading Framework
-
-
-<!-- AUTO-PACKAGE-BADGES:START -->
-<!-- Auto-generated package badges -->
-
-![PyPI version](https://img.shields.io/pypi/v/tradingagents?style=flat-square&logo=pypi&color=green) ![PyPI downloads](https://img.shields.io/pypi/dm/tradingagents?style=flat-square&color=brightgreen) ![PyPI license](https://img.shields.io/pypi/l/tradingagents?style=flat-square) [![Deployed](https://img.shields.io/badge/deployed-0.2.5-blue?style=flat-square)](https://pypi.org/project/tradingagents)
-
-<!-- AUTO-PACKAGE-BADGES:END -->
-## News
-- [2026-05] **TradingAgents v0.2.5** released with the grounded Sentiment Analyst, GPT-5.5 etc. model coverage, Qwen/GLM/MiniMax dual-region support, `TRADINGAGENTS_*` env-var configurability with API-key auto-detection, remote Ollama support, non-US alpha benchmarks, and ticker path-traversal hardening. See [CHANGELOG.md](CHANGELOG.md) for the full list.
-- [2026-04] **TradingAgents v0.2.4** released with structured-output agents (Research Manager, Trader, Portfolio Manager), LangGraph checkpoint resume, persistent decision log, DeepSeek/Qwen/GLM/Azure provider support, Docker, and a Windows UTF-8 encoding fix.
-- [2026-03] **TradingAgents v0.2.3** released with multi-language support, GPT-5.4 family models, unified model catalog, backtesting date fidelity, and proxy support.
-- [2026-03] **TradingAgents v0.2.2** released with GPT-5.4/Gemini 3.1/Claude 4.6 model coverage, five-tier rating scale, OpenAI Responses API, Anthropic effort control, and cross-platform stability.
-- [2026-02] **TradingAgents v0.2.0** released with multi-provider LLM support (GPT-5.x, Gemini 3.x, Claude 4.x, Grok 4.x) and improved system architecture.
-- [2026-01] **Trading-R1** [Technical Report](https://arxiv.org/abs/2509.11420) released, with [Terminal](https://github.com/TauricResearch/Trading-R1) expected to land soon.
-
-<div align="center">
-<a href="https://www.star-history.com/#TauricResearch/TradingAgents&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=TauricResearch/TradingAgents&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=TauricResearch/TradingAgents&type=Date" />
-   <img alt="TradingAgents Star History" src="https://api.star-history.com/svg?repos=TauricResearch/TradingAgents&type=Date" style="width: 80%; height: auto;" />
- </picture>
-</a>
-</div>
-
-> 🎉 **TradingAgents** officially released! We have received numerous inquiries about the work, and we would like to express our thanks for the enthusiasm in our community.
->
-> So we decided to fully open-source the framework. Looking forward to building impactful projects with you!
-
-<div align="center">
-
-🚀 [TradingAgents](#tradingagents-framework) | ⚡ [Installation & CLI](#installation-and-cli) | 🎬 [Demo](https://www.youtube.com/watch?v=90gr5lwjIho) | 📦 [Package Usage](#tradingagents-package) | 🤝 [Contributing](#contributing) | 📄 [Citation](#citation)
-
-</div>
 
 ## TradingAgents Framework
 
@@ -81,16 +54,18 @@ TradingAgents is a multi-agent trading framework that mirrors the dynamics of re
 Our framework decomposes complex trading tasks into specialized roles.
 
 ### Analyst Team
-- Fundamentals Analyst: Evaluates company financials and performance metrics, identifying intrinsic values and potential red flags.
-- Sentiment Analyst: Aggregates news headlines, StockTwits, and Reddit chatter into a single sentiment read to gauge short-term market mood.
-- News Analyst: Monitors global news and macroeconomic indicators, interpreting the impact of events on market conditions.
-- Technical Analyst: Utilizes technical indicators (like MACD and RSI) to detect trading patterns and forecast price movements.
+
+- **Fundamentals Analyst**: Evaluates company financials and performance metrics, identifying intrinsic values and potential red flags.
+- **Sentiment Analyst**: Aggregates news headlines, StockTwits, and Reddit chatter into a single sentiment read to gauge short-term market mood.
+- **News Analyst**: Monitors global news and macroeconomic indicators, interpreting the impact of events on market conditions.
+- **Technical Analyst**: Utilizes technical indicators (like MACD and RSI) to detect trading patterns and forecast price movements.
 
 <p align="center">
   <img src="assets/analyst.png" width="100%" style="display: inline-block; margin: 0 2%;">
 </p>
 
 ### Researcher Team
+
 - Comprises both bullish and bearish researchers who critically assess the insights provided by the Analyst Team. Through structured debates, they balance potential gains against inherent risks.
 
 <p align="center">
@@ -98,6 +73,7 @@ Our framework decomposes complex trading tasks into specialized roles.
 </p>
 
 ### Trader Agent
+
 - Composes reports from the analysts and researchers to make informed trading decisions, determining the timing and magnitude of trades.
 
 <p align="center">
@@ -105,12 +81,212 @@ Our framework decomposes complex trading tasks into specialized roles.
 </p>
 
 ### Risk Management and Portfolio Manager
+
 - Continuously evaluates portfolio risk by assessing market volatility, liquidity, and other risk factors. The risk management team evaluates and adjusts trading strategies, providing assessment reports to the Portfolio Manager for final decision.
 - The Portfolio Manager approves/rejects the transaction proposal. If approved, the order will be sent to the simulated exchange and executed.
 
 <p align="center">
   <img src="assets/risk.png" width="70%" style="display: inline-block; margin: 0 2%;">
 </p>
+
+---
+
+## News
+
+- **[2026-05]** **TradingAgents v0.2.5** released with the grounded Sentiment Analyst, GPT-5.5 etc. model coverage, Qwen/GLM/MiniMax dual-region support, `TRADINGAGENTS_*` env-var configurability with API-key auto-detection, remote Ollama support, non-US alpha benchmarks, and ticker path-traversal hardening. See [CHANGELOG.md](CHANGELOG.md) for the full list.
+- **[2026-04]** **TradingAgents v0.2.4** released with structured-output agents (Research Manager, Trader, Portfolio Manager), LangGraph checkpoint resume, persistent decision log, DeepSeek/Qwen/GLM/Azure provider support, Docker, and a Windows UTF-8 encoding fix.
+- **[2026-03]** **TradingAgents v0.2.3** released with multi-language support, GPT-5.4 family models, unified model catalog, backtesting date fidelity, and proxy support.
+- **[2026-03]** **TradingAgents v0.2.2** released with GPT-5.4/Gemini 3.1/Claude 4.6 model coverage, five-tier rating scale, OpenAI Responses API, Anthropic effort control, and cross-platform stability.
+- **[2026-02]** **TradingAgents v0.2.0** released with multi-provider LLM support (GPT-5.x, Gemini 3.x, Claude 4.x, Grok 4.x) and improved system architecture.
+- **[2026-01]** **Trading-R1** [Technical Report](https://arxiv.org/abs/2509.11420) released, with [Terminal](https://github.com/TauricResearch/Trading-R1) expected to land soon.
+
+---
+
+## Architecture Visualizations
+
+### Multi-Agent Debate Graph
+
+The complete LangGraph pipeline from data ingestion to portfolio decision:
+
+```mermaid
+flowchart TB
+    subgraph DataLayer["Data Ingestion"]
+        D1["Yahoo Finance<br/>Price + Volume"]
+        D2["Alpha Vantage<br/>Fundamentals"]
+        D3["StockTwits / Reddit<br/>Sentiment Data"]
+        D4["Global News<br/>Macro Indicators"]
+    end
+
+    subgraph Analysts["Analyst Team"]
+        A1["Fundamentals Analyst<br/>Financials + Intrinsic Value"]
+        A2["Sentiment Analyst<br/>Social + News Mood"]
+        A3["News Analyst<br/>Macro + Events Impact"]
+        A4["Technical Analyst<br/>MACD + RSI + Patterns"]
+    end
+
+    subgraph Researchers["Researcher Debate"]
+        R1["Bull Researcher<br/>Optimistic Case"]
+        R2["Bear Researcher<br/>Pessimistic Case"]
+        R1 <-->|"Structured Debate<br/>N Rounds"| R2
+    end
+
+    subgraph Trading["Trading Decision"]
+        T1["Trader Agent<br/>Timing + Magnitude"]
+    end
+
+    subgraph Risk["Risk Management"]
+        RK1["Risk Assessment<br/>Volatility + Liquidity"]
+        RK2["Risk Debators<br/>Conservative / Neutral / Aggressive"]
+        RK3["Portfolio Manager<br/>Final Approve / Reject"]
+        RK1 --> RK2 --> RK3
+    end
+
+    subgraph Output["Outcome"]
+        O1["Decision Log<br/>~/.tradingagents/memory/"]
+        O2["Simulated Exchange<br/>Order Execution"]
+    end
+
+    DataLayer --> Analysts
+    Analysts --> Researchers
+    Researchers --> Trading
+    Trading --> Risk
+    RK3 -->|Approved| O2
+    RK3 -->|Rejected| O1
+    O2 --> O1
+
+    style DataLayer fill:#e8f4fd,stroke:#2196f3,color:#000
+    style Analysts fill:#fff3e0,stroke:#ff9800,color:#000
+    style Researchers fill:#fce4ec,stroke:#e91e63,color:#000
+    style Trading fill:#e8f5e9,stroke:#4caf50,color:#000
+    style Risk fill:#f3e5f5,stroke:#7b1fa2,color:#000
+    style Output fill:#e0f2f1,stroke:#009688,color:#000
+```
+
+### Bull-Bear Debate
+
+Structured bull/bear debate flow grounded in analyst reports:
+
+```mermaid
+flowchart LR
+    subgraph Inputs["Analyst Reports"]
+        I1["Fundamental Report<br/>Valuation + Red Flags"]
+        I2["Sentiment Report<br/>Mood Score + Trends"]
+        I3["News Report<br/>Macro Impact Analysis"]
+        I4["Technical Report<br/>Signal Strength + Patterns"]
+    end
+
+    subgraph Debate["Bull vs Bear Debate"]
+        B1["Bull Researcher"]
+        B2["Bear Researcher"]
+        B1 -->|"Round 1<br/>Opening Arguments"| B2
+        B2 -->|"Rebuttal"| B1
+        B1 -->|"Round 2<br/>Counter-Arguments"| B2
+        B2 -->|"Final Rebuttal"| B1
+        B1 -->|"Consensus<br/>Report"| C["Debate Summary<br/>Balanced Risk/Reward"]
+        B2 --> C
+    end
+
+    subgraph Decision["Trader Input"]
+        T["Trader Agent<br/>Receives Debate Summary<br/>+ Analyst Reports<br/>+ Market Data"]
+    end
+
+    Inputs --> Debate
+    C --> T
+
+    style Inputs fill:#e8eaf6,stroke:#3f51b5,color:#000
+    style Debate fill:#fce4ec,stroke:#e91e63,color:#000
+    style Decision fill:#e8f5e9,stroke:#4caf50,color:#000
+```
+
+### Risk Debator Flow
+
+Three-perspective risk assessment before the Portfolio Manager decides:
+
+```mermaid
+flowchart TB
+    subgraph Input["From Trader Agent"]
+        I["Trade Proposal<br/>Direction + Size + Timing"]
+    end
+
+    subgraph RiskTeam["Risk Debators"]
+        R1["Aggressive Debator<br/>Maximize upside potential<br/>Accept higher volatility"]
+        R2["Neutral Debator<br/>Balanced risk-reward<br/>Moderate position sizing"]
+        R3["Conservative Debator<br/>Capital preservation<br/>Minimize drawdown risk"]
+        R1 -->|"Argument"| R2
+        R2 -->|"Argument"| R3
+        R3 -->|"Counter"| R2
+        R2 -->|"Counter"| R1
+    end
+
+    subgraph Assessment["Risk Assessment Report"]
+        A["Combined Risk Score<br/>Volatility + Liquidity + Exposure"]
+    end
+
+    subgraph PM["Portfolio Manager"]
+        P{"Approve / Reject<br/>Transaction?"}
+        P -->|Approved| E1["Send to<br/>Simulated Exchange"]
+        P -->|Rejected| E2["Log Rejection<br/>+ Rationale"]
+    end
+
+    I --> RiskTeam
+    RiskTeam --> Assessment
+    Assessment --> P
+
+    style Input fill:#e8f4fd,stroke:#2196f3,color:#000
+    style RiskTeam fill:#fff3e0,stroke:#ff9800,color:#000
+    style Assessment fill:#e0f2f1,stroke:#009688,color:#000
+    style PM fill:#f3e5f5,stroke:#7b1fa2,color:#000
+```
+
+### LLM Provider Map
+
+All 12+ supported LLM providers categorized by type:
+
+```mermaid
+flowchart TB
+    subgraph Cloud["Cloud Providers"]
+        C1["OpenAI<br/>GPT-5.x / GPT-4.1"]
+        C2["Google<br/>Gemini 3.x"]
+        C3["Anthropic<br/>Claude 4.x"]
+        C4["xAI<br/>Grok 4.x"]
+    end
+
+    subgraph ChinaCloud["China-Region Providers"]
+        CC1["Qwen / DashScope<br/>International + CN"]
+        CC2["GLM / Zhipu<br/>Z.AI + BigModel CN"]
+        CC3["MiniMax<br/>Global + CN<br/>M2.x / 204K ctx"]
+        CC4["DeepSeek<br/>DeepSeek-V4"]
+    end
+
+    subgraph Aggregator["Aggregators"]
+        A1["OpenRouter<br/>Multi-Model Gateway"]
+    end
+
+    subgraph Enterprise["Enterprise"]
+        E1["Azure OpenAI<br/>Enterprise Deployments"]
+        E2["AWS Bedrock<br/>Enterprise Deployments"]
+    end
+
+    subgraph Local["Local / Self-Hosted"]
+        L1["Ollama<br/>Local + Remote<br/>Any GGUF Model"]
+    end
+
+    Cloud --> Config["Unified Config<br/>llm_provider + deep_think_llm + quick_think_llm"]
+    ChinaCloud --> Config
+    Aggregator --> Config
+    Enterprise --> Config
+    Local --> Config
+    Config --> Pipeline["LangGraph Pipeline<br/>Analysts -> Researchers -> Trader -> Risk -> PM"]
+
+    style Cloud fill:#e3f2fd,stroke:#1976d2,color:#000
+    style ChinaCloud fill:#fce4ec,stroke:#e91e63,color:#000
+    style Aggregator fill:#e8f5e9,stroke:#4caf50,color:#000
+    style Enterprise fill:#fff3e0,stroke:#ff9800,color:#000
+    style Local fill:#f3e5f5,stroke:#7b1fa2,color:#000
+    style Pipeline fill:#e0f2f1,stroke:#009688,color:#000
+```
+
+---
 
 ## Installation and CLI
 
@@ -122,7 +298,7 @@ git clone https://github.com/TauricResearch/TradingAgents.git
 cd TradingAgents
 ```
 
-Create a virtual environment in any of your favorite environment managers:
+Create a virtual environment:
 ```bash
 conda create -n tradingagents python=3.13
 conda activate tradingagents
@@ -156,12 +332,12 @@ export GOOGLE_API_KEY=...          # Google (Gemini)
 export ANTHROPIC_API_KEY=...       # Anthropic (Claude)
 export XAI_API_KEY=...             # xAI (Grok)
 export DEEPSEEK_API_KEY=...        # DeepSeek
-export DASHSCOPE_API_KEY=...       # Qwen — International (dashscope-intl.aliyuncs.com)
-export DASHSCOPE_CN_API_KEY=...    # Qwen — China (dashscope.aliyuncs.com)
+export DASHSCOPE_API_KEY=...       # Qwen — International
+export DASHSCOPE_CN_API_KEY=...    # Qwen — China
 export ZHIPU_API_KEY=...           # GLM via Z.AI (international)
-export ZHIPU_CN_API_KEY=...        # GLM via BigModel (China, open.bigmodel.cn)
-export MINIMAX_API_KEY=...         # MiniMax — Global (api.minimax.io, M2.x, 204K ctx)
-export MINIMAX_CN_API_KEY=...      # MiniMax — China (api.minimaxi.com, M2.x, 204K ctx)
+export ZHIPU_CN_API_KEY=...        # GLM via BigModel (China)
+export MINIMAX_API_KEY=...         # MiniMax — Global
+export MINIMAX_CN_API_KEY=...      # MiniMax — China
 export OPENROUTER_API_KEY=...      # OpenRouter
 export ALPHA_VANTAGE_API_KEY=...   # Alpha Vantage
 ```
@@ -182,9 +358,10 @@ Launch the interactive CLI:
 tradingagents          # installed command
 python -m cli.main     # alternative: run directly from source
 ```
+
 You will see a screen where you can select your desired tickers, analysis date, LLM provider, research depth, and more.
 
-### Markets and tickers
+### Markets and Tickers
 
 TradingAgents works with any market Yahoo Finance covers, using the exchange-suffixed ticker. Company identity and the alpha benchmark resolve automatically per market.
 
@@ -207,6 +384,8 @@ An interface will appear showing results as they load, letting you track the age
 <p align="center">
   <img src="assets/cli/cli_transaction.png" width="100%" style="display: inline-block; margin: 0 2%;">
 </p>
+
+---
 
 ## TradingAgents Package
 
@@ -248,19 +427,19 @@ print(decision)
 
 See `tradingagents/default_config.py` for all configuration options.
 
+---
+
 ## Persistence and Recovery
 
-TradingAgents persists two kinds of state across runs.
+### Decision Log
 
-### Decision log
-
-The decision log is always on. Each completed run appends its decision to `~/.tradingagents/memory/trading_memory.md`. On the next run for the same ticker, TradingAgents fetches the realised return (raw and alpha vs SPY), generates a one-paragraph reflection, and injects the most recent same-ticker decisions plus recent cross-ticker lessons into the Portfolio Manager prompt, so each analysis carries forward what worked and what didn't.
+The decision log is always on. Each completed run appends its decision to `~/.tradingagents/memory/trading_memory.md`. On the next run for the same ticker, TradingAgents fetches the realised return (raw and alpha vs SPY), generates a one-paragraph reflection, and injects the most recent same-ticker decisions plus recent cross-ticker lessons into the Portfolio Manager prompt.
 
 Override the path with `TRADINGAGENTS_MEMORY_LOG_PATH`.
 
-### Checkpoint resume
+### Checkpoint Resume
 
-Checkpoint resume is opt-in via `--checkpoint`. When enabled, LangGraph saves state after each node so a crashed or interrupted run resumes from the last successful step instead of starting over. On a resume run you will see `Resuming from step N for <TICKER> on <date>` in the logs; on a new run you will see `Starting fresh`. Checkpoints are cleared automatically on successful completion.
+Checkpoint resume is opt-in via `--checkpoint`. When enabled, LangGraph saves state after each node so a crashed or interrupted run resumes from the last successful step instead of starting over. Checkpoints are cleared automatically on successful completion.
 
 Per-ticker SQLite databases live at `~/.tradingagents/cache/checkpoints/<TICKER>.db` (override the base with `TRADINGAGENTS_CACHE_DIR`). Use `--clear-checkpoints` to reset all of them before a run.
 
@@ -276,13 +455,15 @@ ta = TradingAgentsGraph(config=config)
 _, decision = ta.propagate("NVDA", "2026-01-15")
 ```
 
+---
+
 ## Reproducibility
 
-TradingAgents is LLM-driven, so two runs of the same ticker and date can differ. This is expected for a research tool built on language models, not a defect. The variation comes from a few distinct sources, and it helps to separate them.
+TradingAgents is LLM-driven, so two runs of the same ticker and date can differ. This is expected for a research tool built on language models, not a defect.
 
-Language model sampling is non-deterministic. Even at a fixed temperature, providers do not guarantee byte-identical output across calls, and reasoning models (the default GPT-5.x family, and any thinking-mode model) vary the most because their internal reasoning is itself sampled.
+**Language model sampling** is non-deterministic. Even at a fixed temperature, providers do not guarantee byte-identical output across calls, and reasoning models vary the most because their internal reasoning is itself sampled.
 
-Live data moves. News, StockTwits, and Reddit return different content as time passes, so a run today sees different inputs than a run last week even for the same historical trade date. Pin the analysis date to hold the price and indicator window fixed, but the social and news sources still reflect "now".
+**Live data moves.** News, StockTwits, and Reddit return different content as time passes, so a run today sees different inputs than a run last week even for the same historical trade date. Pin the analysis date to hold the price and indicator window fixed, but the social and news sources still reflect "now".
 
 To reduce variation you can lower the sampling temperature. Set `temperature` in your config (or `TRADINGAGENTS_TEMPERATURE` in `.env`); lower values make models that honor it more repeatable. Reasoning models largely ignore temperature, so for tighter reproducibility pair a low temperature with a non-reasoning model such as `gpt-4.1`.
 
@@ -294,193 +475,9 @@ config["quick_think_llm"] = "gpt-4.1"
 config["temperature"] = 0.0
 ```
 
-What does not vary anymore: the analyzed company identity is resolved deterministically from the ticker before any agent runs, and the market analyst grounds exact price and indicator claims in a verified data snapshot. Earlier reports of "different companies" or fabricated price levels across runs are addressed by these two mechanisms.
+What does not vary anymore: the analyzed company identity is resolved deterministically from the ticker before any agent runs, and the market analyst grounds exact price and indicator claims in a verified data snapshot.
 
 Backtest results are not guaranteed to match any published figure. Returns depend on the model, the temperature, the date range, data quality, and the sampling above. Treat the framework as a research scaffold for studying multi-agent analysis, not as a strategy with a fixed, replicable return.
-
-## 📊 Architecture Visualizations
-
-### Multi-Agent Debate Graph
-
-The complete LangGraph pipeline from data ingestion to portfolio decision:
-
-```mermaid
-flowchart TB
-    subgraph DataLayer["📥 Data Ingestion"]
-        D1["Yahoo Finance<br/>Price + Volume"]
-        D2["Alpha Vantage<br/>Fundamentals"]
-        D3["StockTwits / Reddit<br/>Sentiment Data"]
-        D4["Global News<br/>Macro Indicators"]
-    end
-
-    subgraph Analysts["🔍 Analyst Team"]
-        A1["Fundamentals Analyst<br/>Financials + Intrinsic Value"]
-        A2["Sentiment Analyst<br/>Social + News Mood"]
-        A3["News Analyst<br/>Macro + Events Impact"]
-        A4["Technical Analyst<br/>MACD + RSI + Patterns"]
-    end
-
-    subgraph Researchers["⚖️ Researcher Debate"]
-        R1["Bull Researcher<br/>Optimistic Case"]
-        R2["Bear Researcher<br/>Pessimistic Case"]
-        R1 <-->|"Structured Debate<br/>N Rounds"| R2
-    end
-
-    subgraph Trading["📈 Trading Decision"]
-        T1["Trader Agent<br/>Timing + Magnitude"]
-    end
-
-    subgraph Risk["🛡️ Risk Management"]
-        RK1["Risk Assessment<br/>Volatility + Liquidity"]
-        RK2["Risk Debators<br/>Conservative / Neutral / Aggressive"]
-        RK3["Portfolio Manager<br/>Final Approve / Reject"]
-        RK1 --> RK2 --> RK3
-    end
-
-    subgraph Output["✅ Outcome"]
-        O1["Decision Log<br/>~/.tradingagents/memory/"]
-        O2["Simulated Exchange<br/>Order Execution"]
-    end
-
-    DataLayer --> Analysts
-    Analysts --> Researchers
-    Researchers --> Trading
-    Trading --> Risk
-    RK3 -->|Approved| O2
-    RK3 -->|Rejected| O1
-    O2 --> O1
-
-    style DataLayer fill:#e8f4fd,stroke:#2196f3,color:#000
-    style Analysts fill:#fff3e0,stroke:#ff9800,color:#000
-    style Researchers fill:#fce4ec,stroke:#e91e63,color:#000
-    style Trading fill:#e8f5e9,stroke:#4caf50,color:#000
-    style Risk fill:#f3e5f5,stroke:#7b1fa2,color:#000
-    style Output fill:#e0f2f1,stroke:#009688,color:#000
-```
-
-### Analyst to Researcher Debate
-
-Structured bull/bear debate flow grounded in analyst reports:
-
-```mermaid
-flowchart LR
-    subgraph Inputs["📋 Analyst Reports"]
-        I1["Fundamental Report<br/>Valuation + Red Flags"]
-        I2["Sentiment Report<br/>Mood Score + Trends"]
-        I3["News Report<br/>Macro Impact Analysis"]
-        I4["Technical Report<br/>Signal Strength + Patterns"]
-    end
-
-    subgraph Debate["⚖️ Bull vs Bear Debate"]
-        B1["Bull Researcher"]
-        B2["Bear Researcher"]
-        B1 -->|"Round 1<br/>Opening Arguments"| B2
-        B2 -->|"Rebuttal"| B1
-        B1 -->|"Round 2<br/>Counter-Arguments"| B2
-        B2 -->|"Final Rebuttal"| B1
-        B1 -->|"Consensus<br/>Report"| C["Debate Summary<br/>Balanced Risk/Reward"]
-        B2 --> C
-    end
-
-    subgraph Decision["📊 Trader Input"]
-        T["Trader Agent<br/>Receives Debate Summary<br/>+ Analyst Reports<br/>+ Market Data"]
-    end
-
-    Inputs --> Debate
-    C --> T
-
-    style Inputs fill:#e8eaf6,stroke:#3f51b5,color:#000
-    style Debate fill:#fce4ec,stroke:#e91e63,color:#000
-    style Decision fill:#e8f5e9,stroke:#4caf50,color:#000
-```
-
-### Risk Debator Flow
-
-Three-perspective risk assessment before the Portfolio Manager decides:
-
-```mermaid
-flowchart TB
-    subgraph Input["📥 From Trader Agent"]
-        I["Trade Proposal<br/>Direction + Size + Timing"]
-    end
-
-    subgraph RiskTeam["🛡️ Risk Debators"]
-        R1["🟢 Aggressive Debator<br/>Maximize upside potential<br/>Accept higher volatility"]
-        R2["🟡 Neutral Debator<br/>Balanced risk-reward<br/>Moderate position sizing"]
-        R3["🔴 Conservative Debator<br/>Capital preservation<br/>Minimize drawdown risk"]
-        R1 -->|"Argument"| R2
-        R2 -->|"Argument"| R3
-        R3 -->|"Counter"| R2
-        R2 -->|"Counter"| R1
-    end
-
-    subgraph Assessment["📝 Risk Assessment Report"]
-        A["Combined Risk Score<br/>Volatility + Liquidity + Exposure"]
-    end
-
-    subgraph PM["👔 Portfolio Manager"]
-        P{"Approve / Reject<br/>Transaction?"}
-        P -->|Approved| E1["Send to<br/>Simulated Exchange"]
-        P -->|Rejected| E2["Log Rejection<br/>+ Rationale"]
-    end
-
-    I --> RiskTeam
-    RiskTeam --> Assessment
-    Assessment --> P
-
-    style Input fill:#e8f4fd,stroke:#2196f3,color:#000
-    style RiskTeam fill:#fff3e0,stroke:#ff9800,color:#000
-    style Assessment fill:#e0f2f1,stroke:#009688,color:#000
-    style PM fill:#f3e5f5,stroke:#7b1fa2,color:#000
-```
-
-### LLM Provider Map
-
-All 12+ supported LLM providers categorized by type:
-
-```mermaid
-flowchart TB
-    subgraph Cloud["☁️ Cloud Providers"]
-        C1["OpenAI<br/>GPT-5.x / GPT-4.1"]
-        C2["Google<br/>Gemini 3.x"]
-        C3["Anthropic<br/>Claude 4.x"]
-        C4["xAI<br/>Grok 4.x"]
-    end
-
-    subgraph ChinaCloud["🇨🇳 China-Region Providers"]
-        CC1["Qwen / DashScope<br/>International + CN"]
-        CC2["GLM / Zhipu<br/>Z.AI + BigModel CN"]
-        CC3["MiniMax<br/>Global + CN<br/>M2.x / 204K ctx"]
-        CC4["DeepSeek<br/>DeepSeek-V4"]
-    end
-
-    subgraph Aggregator["🔀 Aggregators"]
-        A1["OpenRouter<br/>Multi-Model Gateway"]
-    end
-
-    subgraph Enterprise["🏢 Enterprise"]
-        E1["Azure OpenAI<br/>Enterprise Deployments"]
-        E2["AWS Bedrock<br/>Enterprise Deployments"]
-    end
-
-    subgraph Local["🏠 Local / Self-Hosted"]
-        L1["Ollama<br/>Local + Remote<br/>Any GGUF Model"]
-    end
-
-    Cloud --> Config["⚙️ Unified Config<br/>llm_provider + deep_think_llm + quick_think_llm"]
-    ChinaCloud --> Config
-    Aggregator --> Config
-    Enterprise --> Config
-    Local --> Config
-    Config --> Pipeline["LangGraph Pipeline<br/>Analysts → Researchers → Trader → Risk → PM"]
-
-    style Cloud fill:#e3f2fd,stroke:#1976d2,color:#000
-    style ChinaCloud fill:#fce4ec,stroke:#e91e63,color:#000
-    style Aggregator fill:#e8f5e9,stroke:#4caf50,color:#000
-    style Enterprise fill:#fff3e0,stroke:#ff9800,color:#000
-    style Local fill:#f3e5f5,stroke:#7b1fa2,color:#000
-    style Pipeline fill:#e0f2f1,stroke:#009688,color:#000
-```
 
 ---
 
@@ -488,18 +485,33 @@ flowchart TB
 
 Contributions are welcome: bug fixes, documentation, and feature ideas; past contributions are credited per release in [`CHANGELOG.md`](CHANGELOG.md).
 
+---
+
 ## Citation
 
 Please reference our work if you find *TradingAgents* provides you with some help :)
 
 ```
 @misc{xiao2025tradingagentsmultiagentsllmfinancial,
-      title={TradingAgents: Multi-Agents LLM Financial Trading Framework}, 
+      title={TradingAgents: Multi-Agents LLM Financial Trading Framework},
       author={Yijia Xiao and Edward Sun and Di Luo and Wei Wang},
       year={2025},
       eprint={2412.20138},
       archivePrefix={arXiv},
       primaryClass={q-fin.TR},
-      url={https://arxiv.org/abs/2412.20138}, 
+      url={https://arxiv.org/abs/2412.20138},
 }
 ```
+
+---
+
+<div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=social)](https://github.com/TauricResearch/TradingAgents)
+
+*TradingAgents - Multi-Agent LLM Financial Trading Framework*
+
+</div>
+
+<!-- FOOTER BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b71c1c,50:c62828,100:e53935&height=100&section=footer" />
