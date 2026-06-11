@@ -27,6 +27,13 @@
 
 # TradingAgents: Multi-Agents LLM Financial Trading Framework
 
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+<!-- Auto-generated package badges -->
+
+![PyPI version](https://img.shields.io/pypi/v/tradingagents?style=flat-square&logo=pypi&color=green) ![PyPI downloads](https://img.shields.io/pypi/dm/tradingagents?style=flat-square&color=brightgreen) ![PyPI license](https://img.shields.io/pypi/l/tradingagents?style=flat-square) [![Deployed](https://img.shields.io/badge/deployed-0.2.5-blue?style=flat-square)](https://pypi.org/project/tradingagents)
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 ## News
 - [2026-05] **TradingAgents v0.2.5** released with the grounded Sentiment Analyst, GPT-5.5 etc. model coverage, Qwen/GLM/MiniMax dual-region support, `TRADINGAGENTS_*` env-var configurability with API-key auto-detection, remote Ollama support, non-US alpha benchmarks, and ticker path-traversal hardening. See [CHANGELOG.md](CHANGELOG.md) for the full list.
 - [2026-04] **TradingAgents v0.2.4** released with structured-output agents (Research Manager, Trader, Portfolio Manager), LangGraph checkpoint resume, persistent decision log, DeepSeek/Qwen/GLM/Azure provider support, Docker, and a Windows UTF-8 encoding fix.
