@@ -1,3 +1,9 @@
+> **:fork_and_knife: This is a FORK of [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)**
+> The original project is maintained by the [TauricResearch](https://github.com/TauricResearch) team.
+> This fork may contain additional enhancements, visualizations, and modifications.
+
+[![Fork of TauricResearch/TradingAgents](https://img.shields.io/badge/FORK-TauricResearch%2FTradingAgents-blue?style=for-the-badge&logo=github)](https://github.com/TauricResearch/TradingAgents)
+
 <p align="center">
   <img src="assets/TauricResearch.png" style="width: 60%; height: auto;">
 </p>
@@ -291,6 +297,192 @@ config["temperature"] = 0.0
 What does not vary anymore: the analyzed company identity is resolved deterministically from the ticker before any agent runs, and the market analyst grounds exact price and indicator claims in a verified data snapshot. Earlier reports of "different companies" or fabricated price levels across runs are addressed by these two mechanisms.
 
 Backtest results are not guaranteed to match any published figure. Returns depend on the model, the temperature, the date range, data quality, and the sampling above. Treat the framework as a research scaffold for studying multi-agent analysis, not as a strategy with a fixed, replicable return.
+
+## 📊 Architecture Visualizations
+
+### Multi-Agent Debate Graph
+
+The complete LangGraph pipeline from data ingestion to portfolio decision:
+
+```mermaid
+flowchart TB
+    subgraph DataLayer["📥 Data Ingestion"]
+        D1["Yahoo Finance<br/>Price + Volume"]
+        D2["Alpha Vantage<br/>Fundamentals"]
+        D3["StockTwits / Reddit<br/>Sentiment Data"]
+        D4["Global News<br/>Macro Indicators"]
+    end
+
+    subgraph Analysts["🔍 Analyst Team"]
+        A1["Fundamentals Analyst<br/>Financials + Intrinsic Value"]
+        A2["Sentiment Analyst<br/>Social + News Mood"]
+        A3["News Analyst<br/>Macro + Events Impact"]
+        A4["Technical Analyst<br/>MACD + RSI + Patterns"]
+    end
+
+    subgraph Researchers["⚖️ Researcher Debate"]
+        R1["Bull Researcher<br/>Optimistic Case"]
+        R2["Bear Researcher<br/>Pessimistic Case"]
+        R1 <-->|"Structured Debate<br/>N Rounds"| R2
+    end
+
+    subgraph Trading["📈 Trading Decision"]
+        T1["Trader Agent<br/>Timing + Magnitude"]
+    end
+
+    subgraph Risk["🛡️ Risk Management"]
+        RK1["Risk Assessment<br/>Volatility + Liquidity"]
+        RK2["Risk Debators<br/>Conservative / Neutral / Aggressive"]
+        RK3["Portfolio Manager<br/>Final Approve / Reject"]
+        RK1 --> RK2 --> RK3
+    end
+
+    subgraph Output["✅ Outcome"]
+        O1["Decision Log<br/>~/.tradingagents/memory/"]
+        O2["Simulated Exchange<br/>Order Execution"]
+    end
+
+    DataLayer --> Analysts
+    Analysts --> Researchers
+    Researchers --> Trading
+    Trading --> Risk
+    RK3 -->|Approved| O2
+    RK3 -->|Rejected| O1
+    O2 --> O1
+
+    style DataLayer fill:#e8f4fd,stroke:#2196f3,color:#000
+    style Analysts fill:#fff3e0,stroke:#ff9800,color:#000
+    style Researchers fill:#fce4ec,stroke:#e91e63,color:#000
+    style Trading fill:#e8f5e9,stroke:#4caf50,color:#000
+    style Risk fill:#f3e5f5,stroke:#7b1fa2,color:#000
+    style Output fill:#e0f2f1,stroke:#009688,color:#000
+```
+
+### Analyst to Researcher Debate
+
+Structured bull/bear debate flow grounded in analyst reports:
+
+```mermaid
+flowchart LR
+    subgraph Inputs["📋 Analyst Reports"]
+        I1["Fundamental Report<br/>Valuation + Red Flags"]
+        I2["Sentiment Report<br/>Mood Score + Trends"]
+        I3["News Report<br/>Macro Impact Analysis"]
+        I4["Technical Report<br/>Signal Strength + Patterns"]
+    end
+
+    subgraph Debate["⚖️ Bull vs Bear Debate"]
+        B1["Bull Researcher"]
+        B2["Bear Researcher"]
+        B1 -->|"Round 1<br/>Opening Arguments"| B2
+        B2 -->|"Rebuttal"| B1
+        B1 -->|"Round 2<br/>Counter-Arguments"| B2
+        B2 -->|"Final Rebuttal"| B1
+        B1 -->|"Consensus<br/>Report"| C["Debate Summary<br/>Balanced Risk/Reward"]
+        B2 --> C
+    end
+
+    subgraph Decision["📊 Trader Input"]
+        T["Trader Agent<br/>Receives Debate Summary<br/>+ Analyst Reports<br/>+ Market Data"]
+    end
+
+    Inputs --> Debate
+    C --> T
+
+    style Inputs fill:#e8eaf6,stroke:#3f51b5,color:#000
+    style Debate fill:#fce4ec,stroke:#e91e63,color:#000
+    style Decision fill:#e8f5e9,stroke:#4caf50,color:#000
+```
+
+### Risk Debator Flow
+
+Three-perspective risk assessment before the Portfolio Manager decides:
+
+```mermaid
+flowchart TB
+    subgraph Input["📥 From Trader Agent"]
+        I["Trade Proposal<br/>Direction + Size + Timing"]
+    end
+
+    subgraph RiskTeam["🛡️ Risk Debators"]
+        R1["🟢 Aggressive Debator<br/>Maximize upside potential<br/>Accept higher volatility"]
+        R2["🟡 Neutral Debator<br/>Balanced risk-reward<br/>Moderate position sizing"]
+        R3["🔴 Conservative Debator<br/>Capital preservation<br/>Minimize drawdown risk"]
+        R1 -->|"Argument"| R2
+        R2 -->|"Argument"| R3
+        R3 -->|"Counter"| R2
+        R2 -->|"Counter"| R1
+    end
+
+    subgraph Assessment["📝 Risk Assessment Report"]
+        A["Combined Risk Score<br/>Volatility + Liquidity + Exposure"]
+    end
+
+    subgraph PM["👔 Portfolio Manager"]
+        P{"Approve / Reject<br/>Transaction?"}
+        P -->|Approved| E1["Send to<br/>Simulated Exchange"]
+        P -->|Rejected| E2["Log Rejection<br/>+ Rationale"]
+    end
+
+    I --> RiskTeam
+    RiskTeam --> Assessment
+    Assessment --> P
+
+    style Input fill:#e8f4fd,stroke:#2196f3,color:#000
+    style RiskTeam fill:#fff3e0,stroke:#ff9800,color:#000
+    style Assessment fill:#e0f2f1,stroke:#009688,color:#000
+    style PM fill:#f3e5f5,stroke:#7b1fa2,color:#000
+```
+
+### LLM Provider Map
+
+All 12+ supported LLM providers categorized by type:
+
+```mermaid
+flowchart TB
+    subgraph Cloud["☁️ Cloud Providers"]
+        C1["OpenAI<br/>GPT-5.x / GPT-4.1"]
+        C2["Google<br/>Gemini 3.x"]
+        C3["Anthropic<br/>Claude 4.x"]
+        C4["xAI<br/>Grok 4.x"]
+    end
+
+    subgraph ChinaCloud["🇨🇳 China-Region Providers"]
+        CC1["Qwen / DashScope<br/>International + CN"]
+        CC2["GLM / Zhipu<br/>Z.AI + BigModel CN"]
+        CC3["MiniMax<br/>Global + CN<br/>M2.x / 204K ctx"]
+        CC4["DeepSeek<br/>DeepSeek-V4"]
+    end
+
+    subgraph Aggregator["🔀 Aggregators"]
+        A1["OpenRouter<br/>Multi-Model Gateway"]
+    end
+
+    subgraph Enterprise["🏢 Enterprise"]
+        E1["Azure OpenAI<br/>Enterprise Deployments"]
+        E2["AWS Bedrock<br/>Enterprise Deployments"]
+    end
+
+    subgraph Local["🏠 Local / Self-Hosted"]
+        L1["Ollama<br/>Local + Remote<br/>Any GGUF Model"]
+    end
+
+    Cloud --> Config["⚙️ Unified Config<br/>llm_provider + deep_think_llm + quick_think_llm"]
+    ChinaCloud --> Config
+    Aggregator --> Config
+    Enterprise --> Config
+    Local --> Config
+    Config --> Pipeline["LangGraph Pipeline<br/>Analysts → Researchers → Trader → Risk → PM"]
+
+    style Cloud fill:#e3f2fd,stroke:#1976d2,color:#000
+    style ChinaCloud fill:#fce4ec,stroke:#e91e63,color:#000
+    style Aggregator fill:#e8f5e9,stroke:#4caf50,color:#000
+    style Enterprise fill:#fff3e0,stroke:#ff9800,color:#000
+    style Local fill:#f3e5f5,stroke:#7b1fa2,color:#000
+    style Pipeline fill:#e0f2f1,stroke:#009688,color:#000
+```
+
+---
 
 ## Contributing
 
