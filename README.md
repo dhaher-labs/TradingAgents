@@ -292,7 +292,7 @@ flowchart TB
 
 Clone TradingAgents:
 ```bash
-git clone https://github.com/TauricResearch/TradingAgents.git
+git clone https://codeberg.org/Dhaher-Labs/TradingAgents.git
 cd TradingAgents
 ```
 
